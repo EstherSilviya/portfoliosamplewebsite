@@ -1,0 +1,244 @@
+
+    .about-title {
+      font-weight: 700;
+      font-size: 32px;
+    }
+
+    .about-underline {
+      width: 60px;
+      height: 3px;
+      background-color: #20c997;
+      margin: 10px auto 30px;
+    }
+
+    .about-img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .info-list li {
+      list-style: none;
+      padding: 8px 0;
+      font-size: 16px;
+    }
+
+    .info-list li::before {
+      content: "›";
+      color: #20c997;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+  
+
+    .skill-title {
+      font-weight: 700;
+      font-size: 32px;
+    }
+
+    .skill-underline {
+      width: 60px;
+      height: 3px;
+      background-color: #20c997;
+      margin: 10px auto 30px;
+    }
+
+ 
+.progress {
+  height: 10px;
+  background-color: #eaeaea;
+}
+
+.progress-bar {
+  background-color: #20c997 !important;
+}
+
+
+    .facts-section {
+      padding: 100px 0;
+      background-color: #fff;
+    }
+
+    .facts-title {
+      font-size: 36px;
+      font-weight: 700;
+    }
+
+    .facts-underline {
+      width: 60px;
+      height: 3px;
+      background-color: #1abc9c;
+      margin: 12px auto 25px;
+    }
+
+    .facts-desc {
+      color: #666;
+      max-width: 650px;
+      margin: 0 auto 80px;
+      font-size: 16px;
+    }
+
+    .fact-number {
+      font-size: 48px;
+      font-weight: 700;
+      color: #222;
+    }
+
+    .fact-underline {
+      width: 25px;
+      height: 3px;
+      background-color: #1abc9c;
+      margin: 15px auto;
+    }
+
+    .fact-text {
+      color: #777;
+      font-size: 16px;
+    }
+
+
+.testimonial-section{
+  padding:100px 0;
+  text-align:center;
+  background:#fff;
+}
+
+.title{
+  font-size:36px;
+  font-weight:700;
+}
+.underline{
+  width:60px;
+  height:3px;
+  background:#1abc9c;
+  margin:12px auto 25px;
+}
+.subtitle{
+  max-width:700px;
+  margin:0 auto 70px;
+  color:#666;
+}
+
+/* space for dots */
+.carousel-item{
+  padding-bottom:80px;
+}
+
+.testimonial-img{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:15px;
+}
+
+.name{
+  font-size:20px;
+  font-weight:600;
+}
+.role{
+  color:#888;
+  margin-bottom:8px;
+}
+
+.stars i{
+  color:#ffc107;
+  font-size:18px;
+}
+
+.review{
+  max-width:900px;
+  margin:40px auto 0;
+  font-size:18px;
+  font-style:italic;
+  color:#555;
+  position:relative;
+}
+.review::before{
+  content:"“";
+  font-size:60px;
+  color:#7fd1c6;
+  position:absolute;
+  left:-40px;
+  top:-20px;
+}
+.review::after{
+  content:"”";
+  font-size:60px;
+  color:#7fd1c6;
+  position:absolute;
+  right:-40px;
+  bottom:-20px;
+}
+
+/* dots */
+.carousel-indicators{
+  bottom:0;
+}
+.carousel-indicators [data-bs-target]{
+  width:12px;
+  height:0px;
+  border-radius:50%;
+  background:#ccc;
+}
+.carousel-indicators .active{
+  background:#1abc9c;
+}
+
+/* Navbar background */
+.navbar {
+  background-color: #f7f7f7;
+  padding: 15px 0;
+}
+
+/* Logo */
+.navbar-brand {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #222;
+}
+
+/* Menu links */
+/* Base menu style */
+.nav-link {
+  color: #444 !important;
+  font-weight: 500;
+  margin: 0 12px;
+  position: relative;
+}
+
+/* underline base (hidden) */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #34b7a7;
+  left: 0;
+  bottom: -6px;
+  transition: width 0.3s ease;
+}
+
+/* hover underline for ALL menu items */
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Home (active) underline ALWAYS visible */
+.nav-link.active::after {
+  width: 100%;
+}
+
+
+
+/* Social icons */
+.social-icons a {
+  font-size: 18px;
+  color: #555;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #34b7a7;
+}

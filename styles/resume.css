@@ -1,0 +1,128 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+
+/* Navbar background */
+.navbar {
+  background-color: #f7f7f7;
+  padding: 15px 0;
+}
+
+/* Logo */
+.navbar-brand {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #222;
+}
+
+/* Menu links */
+/* Base menu style */
+.nav-link {
+  color: #444 !important;
+  font-weight: 500;
+  margin: 0 12px;
+  position: relative;
+}
+
+/* underline base (hidden) */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #34b7a7;
+  left: 0;
+  bottom: -6px;
+  transition: width 0.3s ease;
+}
+
+/* hover underline for ALL menu items */
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Home (active) underline ALWAYS visible */
+.nav-link.active::after {
+  width: 100%;
+}
+
+
+
+/* Social icons */
+.social-icons a {
+  font-size: 18px;
+  color: #555;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #34b7a7;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 30px;
+  border-left: 2px solid #0bbcd6;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 35px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-item .dot {
+  position: absolute;
+  left: -36px;
+  top: -10px;
+  width: 14px;
+  height: 14px;
+  background-color: #fff;
+  border: 2px solid #0bbcd6;
+  border-radius: 50%;
+}
+
+.timeline-item h5 {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.timeline-item .year {
+  font-weight: 600;
+  color: #000;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.timeline-item ul {
+  padding-left: 18px;
+}
+
+.timeline-item ul li {
+  margin-bottom: 6px;
+}
+
+
+.resume-title {
+      font-weight: 700;
+      font-size: 32px;
+    }
+
+    .resume-underline {
+      width: 60px;
+      height: 3px;
+      background-color: #20c997;
+      margin: 10px auto 30px;
+    }
